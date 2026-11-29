@@ -1,0 +1,4 @@
+2026-11-29 09:51:39,156 [INFO] Created employee Pamela Farrell -> empNumber=347
+2026-11-29 09:51:39,706 [INFO] Created user 'jerry03' (id=217) for empNumber=347
+2026-11-29 09:51:39,987 [INFO] Deleted users [217]
+2026-11-29 09:51:40,268 [INFO] Deleted employees [347]
