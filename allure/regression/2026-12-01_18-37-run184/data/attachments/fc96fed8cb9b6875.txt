@@ -1,0 +1,2 @@
+2026-12-01 18:45:07,503 [INFO] Created employee Nicole Martin -> empNumber=328
+2026-12-01 18:45:07,801 [INFO] Deleted employees [328]
