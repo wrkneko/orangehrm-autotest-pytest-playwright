@@ -1,0 +1,4 @@
+2026-12-02 23:53:26,161 [INFO] Created employee Michael Martin -> empNumber=403
+2026-12-02 23:53:26,749 [INFO] Created user 'tiffany65' (id=371) for empNumber=403
+2026-12-02 23:53:27,053 [INFO] Deleted users [371]
+2026-12-02 23:53:27,384 [INFO] Deleted employees [403]

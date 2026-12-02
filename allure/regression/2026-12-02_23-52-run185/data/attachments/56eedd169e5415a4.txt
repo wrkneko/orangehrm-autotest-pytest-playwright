@@ -1,0 +1,2 @@
+2026-12-02 23:53:24,820 [INFO] Created employee Jennifer Mckenzie -> empNumber=401
+2026-12-02 23:53:25,135 [INFO] Deleted employees [401]
