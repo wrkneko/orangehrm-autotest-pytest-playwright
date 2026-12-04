@@ -1,0 +1,2 @@
+2026-12-04 02:51:40,839 [INFO] Created employee Jake Harrison -> empNumber=339
+2026-12-04 02:51:41,118 [INFO] Deleted employees [339]

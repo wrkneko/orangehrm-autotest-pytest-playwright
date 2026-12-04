@@ -1,0 +1,8 @@
+2026-12-04 02:52:18,111 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewDefinedPredefinedReports
+2026-12-04 02:52:18,446 [INFO] Clicking: <Locator frame=<Frame name= url='https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewDefinedPredefinedReports'> selector='internal:role=button[name="Add"i]'>
+2026-12-04 02:52:19,701 [INFO] Filling 'Report name': Report Current 17144
+2026-12-04 02:52:19,994 [INFO] Clicking: Add selection criteria
+2026-12-04 02:52:20,032 [INFO] Filling 'Employee name': test
+2026-12-04 02:52:21,559 [INFO] Clicking: Add display field
+2026-12-04 02:52:21,595 [INFO] Clicking: Save report
+2026-12-04 02:52:21,937 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewDefinedPredefinedReports

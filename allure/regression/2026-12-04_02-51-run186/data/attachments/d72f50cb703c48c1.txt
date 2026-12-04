@@ -1,0 +1,3 @@
+2026-12-04 02:52:12,721 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-12-04 02:52:13,122 [INFO] Filling 'employee name search': test
+2026-12-04 02:52:15,270 [INFO] Clicking: Search button

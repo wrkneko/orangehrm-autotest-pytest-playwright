@@ -1,0 +1,4 @@
+2026-12-04 02:51:42,035 [INFO] Created employee Brittany Cooper -> empNumber=341
+2026-12-04 02:51:42,582 [INFO] Created user 'joshualucas' (id=106) for empNumber=341
+2026-12-04 02:51:42,854 [INFO] Deleted users [106]
+2026-12-04 02:51:43,305 [INFO] Deleted employees [341]

@@ -1,0 +1,2 @@
+2026-12-04 02:51:41,415 [INFO] Created employee Timothy Riley -> empNumber=340
+2026-12-04 02:51:41,714 [INFO] Deleted employees [340]
