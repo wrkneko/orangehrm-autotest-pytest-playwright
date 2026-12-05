@@ -1,0 +1,4 @@
+INFO     src.api.api_client:api_client.py:68 Created employee Charles Butler -> empNumber=227
+INFO     src.api.api_client:api_client.py:84 Created user 'karen38' (id=76) for empNumber=227
+INFO     src.api.api_client:api_client.py:115 Deleted users [76]
+INFO     src.api.api_client:api_client.py:104 Deleted employees [227]

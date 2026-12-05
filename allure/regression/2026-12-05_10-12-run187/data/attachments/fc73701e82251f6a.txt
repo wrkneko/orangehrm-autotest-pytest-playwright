@@ -1,0 +1,2 @@
+2026-12-05 10:12:50,640 [INFO] Created employee James Moore -> empNumber=225
+2026-12-05 10:12:51,147 [INFO] Deleted employees [225]

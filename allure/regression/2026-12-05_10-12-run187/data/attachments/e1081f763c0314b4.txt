@@ -1,0 +1,2 @@
+2026-12-05 10:12:51,434 [INFO] Created employee Steven Smith -> empNumber=226
+2026-12-05 10:12:51,721 [INFO] Deleted employees [226]
