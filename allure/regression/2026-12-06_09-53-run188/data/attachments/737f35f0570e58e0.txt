@@ -1,0 +1,4 @@
+2026-12-06 09:54:15,267 [INFO] Created employee Jason Hall -> empNumber=417
+2026-12-06 09:54:15,844 [INFO] Created user 'rodriguezchristopher' (id=83) for empNumber=417
+2026-12-06 09:54:16,138 [INFO] Deleted users [83]
+2026-12-06 09:54:16,437 [INFO] Deleted employees [417]

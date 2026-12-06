@@ -1,0 +1,2 @@
+2026-12-06 09:54:13,973 [INFO] Created employee Bridget Green -> empNumber=415
+2026-12-06 09:54:14,310 [INFO] Deleted employees [415]

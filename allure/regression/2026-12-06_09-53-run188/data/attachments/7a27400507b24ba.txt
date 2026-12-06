@@ -1,0 +1,2 @@
+2026-12-06 09:54:14,648 [INFO] Created employee David Larson -> empNumber=416
+2026-12-06 09:54:14,951 [INFO] Deleted employees [416]
