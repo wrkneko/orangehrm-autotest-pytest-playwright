@@ -1,0 +1,4 @@
+2026-12-07 10:59:48,904 [INFO] Created employee Maria Vargas -> empNumber=528
+2026-12-07 10:59:51,633 [INFO] Created user 'scottgill' (id=284) for empNumber=528
+2026-12-07 10:59:53,715 [INFO] Deleted users [284]
+2026-12-07 10:59:54,813 [INFO] Deleted employees [528]
