@@ -1,0 +1,2 @@
+2026-12-08 12:49:41,550 [INFO] Created employee Laurie Phillips -> empNumber=417
+2026-12-08 12:49:45,035 [INFO] Deleted employees [417]

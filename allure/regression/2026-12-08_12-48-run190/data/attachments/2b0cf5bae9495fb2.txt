@@ -1,0 +1,2 @@
+2026-12-08 12:49:46,547 [INFO] Created employee Steven Haley -> empNumber=418
+2026-12-08 12:49:48,734 [INFO] Deleted employees [418]

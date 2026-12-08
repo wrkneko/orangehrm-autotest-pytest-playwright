@@ -1,0 +1,4 @@
+2026-12-08 12:49:51,120 [INFO] Created employee Andrea Marsh -> empNumber=419
+2026-12-08 12:49:54,530 [INFO] Created user 'pamelajennings' (id=116) for empNumber=419
+2026-12-08 12:49:56,135 [INFO] Deleted users [116]
+2026-12-08 12:49:57,244 [INFO] Deleted employees [419]
