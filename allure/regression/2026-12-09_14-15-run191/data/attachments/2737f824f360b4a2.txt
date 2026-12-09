@@ -1,0 +1,2 @@
+2026-12-09 14:16:14,918 [INFO] Created employee Barbara Thompson -> empNumber=234
+2026-12-09 14:16:15,216 [INFO] Deleted employees [234]
