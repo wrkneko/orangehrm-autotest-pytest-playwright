@@ -1,0 +1,2 @@
+2026-12-10 16:22:37,750 [INFO] Created employee Manuel Andrews -> empNumber=314
+2026-12-10 16:22:39,429 [INFO] Deleted employees [314]

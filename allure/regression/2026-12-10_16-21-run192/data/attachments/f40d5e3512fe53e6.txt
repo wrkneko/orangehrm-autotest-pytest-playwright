@@ -1,0 +1,4 @@
+2026-12-10 16:22:40,550 [INFO] Created employee Nicholas Jones -> empNumber=315
+2026-12-10 16:22:44,539 [INFO] Created user 'ryanponce' (id=135) for empNumber=315
+2026-12-10 16:22:46,443 [INFO] Deleted users [135]
+2026-12-10 16:22:47,932 [INFO] Deleted employees [315]
