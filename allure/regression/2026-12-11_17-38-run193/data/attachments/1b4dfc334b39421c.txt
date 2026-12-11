@@ -1,0 +1,4 @@
+2026-12-11 17:40:56,215 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-11 17:40:58,471 [INFO] Clicking: <Locator frame=<Frame name= url='https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'> selector='internal:text="Forgot your password?"s'>
+2026-12-11 17:40:59,365 [INFO] Filling 'Username field empty': 
+2026-12-11 17:40:59,661 [INFO] Clicking: Reset Password button

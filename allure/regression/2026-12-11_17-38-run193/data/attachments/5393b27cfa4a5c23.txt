@@ -1,0 +1,4 @@
+2026-12-11 17:39:20,277 [INFO] Created employee Cheyenne King -> empNumber=301
+2026-12-11 17:39:20,857 [INFO] Created user 'rachel86' (id=112) for empNumber=301
+2026-12-11 17:39:21,155 [INFO] Deleted users [112]
+2026-12-11 17:39:21,474 [INFO] Deleted employees [301]
