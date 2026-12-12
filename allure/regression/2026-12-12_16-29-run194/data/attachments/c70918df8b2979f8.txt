@@ -1,0 +1,4 @@
+2026-12-12 16:30:37,443 [INFO] Created employee Lindsay Shea -> empNumber=244
+2026-12-12 16:30:37,970 [INFO] Created user 'bchavez' (id=80) for empNumber=244
+2026-12-12 16:30:38,242 [INFO] Deleted users [80]
+2026-12-12 16:30:38,512 [INFO] Deleted employees [244]
