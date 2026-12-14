@@ -1,0 +1,67 @@
+2026-12-14 16:52:56,041 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-14 16:52:57,467 [INFO] Filling 'username field': Admin
+2026-12-14 16:52:57,765 [INFO] Filling 'password field': admin123
+2026-12-14 16:52:57,770 [INFO] Clicking: Login button
+2026-12-14 16:53:00,563 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/pim/addEmployee
+2026-12-14 16:53:00,923 [INFO] Filling 'first name': Christina
+2026-12-14 16:53:01,725 [INFO] Filling 'last name': Peterson
+2026-12-14 16:53:01,736 [INFO] Filling 'employee id': 877399
+2026-12-14 16:53:01,742 [INFO] Clicking: Save button
+2026-12-14 16:53:06,778 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-12-14 16:53:07,071 [INFO] Filling 'employee id search': 877399
+2026-12-14 16:53:07,374 [INFO] Clicking: Search button
+2026-12-14 16:53:23,264 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-12-14 16:53:23,560 [INFO] Filling 'employee id search': 877399
+2026-12-14 16:53:23,880 [INFO] Clicking: Search button
+2026-12-14 16:53:25,735 [INFO] Clicking: employee row checkbox
+2026-12-14 16:53:25,764 [INFO] Clicking: Delete Selected button
+2026-12-14 16:53:25,797 [INFO] Clicking: Confirm delete button
+2026-12-14 16:53:29,670 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/pim/addEmployee
+2026-12-14 16:53:30,059 [INFO] Filling 'first name': Christopher
+2026-12-14 16:53:30,859 [INFO] Filling 'last name': Walker
+2026-12-14 16:53:30,869 [INFO] Filling 'employee id': 104946
+2026-12-14 16:53:30,876 [INFO] Clicking: Save button
+2026-12-14 16:53:35,836 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-12-14 16:53:36,157 [INFO] Filling 'employee id search': 104946
+2026-12-14 16:53:36,449 [INFO] Clicking: Search button
+2026-12-14 16:53:38,305 [INFO] Clicking: employee row checkbox
+2026-12-14 16:53:38,331 [INFO] Clicking: Delete Selected button
+2026-12-14 16:53:38,362 [INFO] Clicking: Confirm delete button
+2026-12-14 16:53:38,698 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-12-14 16:53:38,988 [INFO] Filling 'employee id search': 104946
+2026-12-14 16:53:39,296 [INFO] Clicking: Search button
+2026-12-14 16:53:40,154 [ERROR] Failed to clean up employee 104946
+Traceback (most recent call last):
+  File "/home/runner/work/orangehrm-autotest-pytest-playwright/orangehrm-autotest-pytest-playwright/conftest.py", line 129, in employee_cleanup
+    list_page.cleanup_employee(employee_id)
+  File "/home/runner/work/orangehrm-autotest-pytest-playwright/orangehrm-autotest-pytest-playwright/src/pages/pim/employee_pages.py", line 163, in cleanup_employee
+    if self.employee_exists(employee_id):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/orangehrm-autotest-pytest-playwright/orangehrm-autotest-pytest-playwright/src/pages/pim/employee_pages.py", line 157, in employee_exists
+    self.search_by_id(employee_id)
+  File "/home/runner/work/orangehrm-autotest-pytest-playwright/orangehrm-autotest-pytest-playwright/src/pages/pim/employee_pages.py", line 92, in search_by_id
+    self.wait_for_filtered_results(employee_id)
+  File "/home/runner/work/orangehrm-autotest-pytest-playwright/orangehrm-autotest-pytest-playwright/src/pages/pim/employee_pages.py", line 113, in wait_for_filtered_results
+    ).to_be_visible(timeout=timeout)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 23019, in to_be_visible
+    self._sync(
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_assertions.py", line 841, in to_be_visible
+    await self._expect_impl(
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_assertions.py", line 126, in _expect_impl
+    _record_soft_or_raise(
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/_assertions.py", line 60, in _record_soft_or_raise
+    raise error
+AssertionError: Locator expected to be visible
+Actual value: None
+Error: strict mode violation: locator(".oxd-table-card").first.or_(get_by_text("No Records Found")) resolved to 2 elements:
+    1) <span data-v-7b563373="" data-v-5a621acd="" class="oxd-text oxd-text--span">No Records Found</span> aka locator("span").filter(has_text="No Records Found")
+    2) <p data-v-7b563373="" data-v-35c8fe09="" class="oxd-text oxd-text--p oxd-text--toast-message oxd-toast-content-text">No Records Found</p> aka locator("#oxd-toaster_1").get_by_text("No Records Found")
+ 
+Call log:
+  - Expect "to_be_visible" with timeout 15000ms
+  - waiting for locator(".oxd-table-card").first.or_(get_by_text("No Records Found"))
+

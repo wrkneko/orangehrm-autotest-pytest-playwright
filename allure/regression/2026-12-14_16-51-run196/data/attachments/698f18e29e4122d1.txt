@@ -1,0 +1,18 @@
+2026-12-14 16:52:56,041 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-14 16:52:57,467 [INFO] Filling 'username field': Admin
+2026-12-14 16:52:57,765 [INFO] Filling 'password field': admin123
+2026-12-14 16:52:57,770 [INFO] Clicking: Login button
+2026-12-14 16:53:00,563 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/pim/addEmployee
+2026-12-14 16:53:00,923 [INFO] Filling 'first name': Christina
+2026-12-14 16:53:01,725 [INFO] Filling 'last name': Peterson
+2026-12-14 16:53:01,736 [INFO] Filling 'employee id': 877399
+2026-12-14 16:53:01,742 [INFO] Clicking: Save button
+2026-12-14 16:53:06,778 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-12-14 16:53:07,071 [INFO] Filling 'employee id search': 877399
+2026-12-14 16:53:07,374 [INFO] Clicking: Search button
+2026-12-14 16:53:23,264 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList
+2026-12-14 16:53:23,560 [INFO] Filling 'employee id search': 877399
+2026-12-14 16:53:23,880 [INFO] Clicking: Search button
+2026-12-14 16:53:25,735 [INFO] Clicking: employee row checkbox
+2026-12-14 16:53:25,764 [INFO] Clicking: Delete Selected button
+2026-12-14 16:53:25,797 [INFO] Clicking: Confirm delete button

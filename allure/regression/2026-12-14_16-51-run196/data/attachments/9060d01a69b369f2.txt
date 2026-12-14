@@ -1,0 +1,2 @@
+2026-12-14 16:52:42,865 [INFO] Created employee Thomas Park -> empNumber=319
+2026-12-14 16:52:43,137 [INFO] Deleted employees [319]
