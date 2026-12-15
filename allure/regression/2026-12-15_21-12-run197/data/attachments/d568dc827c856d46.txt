@@ -1,0 +1,4 @@
+2026-12-15 21:12:50,478 [INFO] Created employee Alexander Martinez -> empNumber=281
+2026-12-15 21:12:51,192 [INFO] Created user 'jamie23' (id=68) for empNumber=281
+2026-12-15 21:12:51,459 [INFO] Deleted users [68]
+2026-12-15 21:12:51,737 [INFO] Deleted employees [281]

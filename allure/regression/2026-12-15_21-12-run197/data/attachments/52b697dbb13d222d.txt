@@ -1,0 +1,2 @@
+2026-12-15 21:12:49,266 [INFO] Created employee Darren Shaffer -> empNumber=279
+2026-12-15 21:12:49,546 [INFO] Deleted employees [279]

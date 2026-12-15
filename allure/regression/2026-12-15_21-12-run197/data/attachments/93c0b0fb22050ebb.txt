@@ -1,0 +1,13 @@
+2026-12-15 21:13:39,936 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewDefinedPredefinedReports
+2026-12-15 21:13:40,337 [INFO] Clicking: <Locator frame=<Frame name= url='https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewDefinedPredefinedReports'> selector='internal:role=button[name="Add"i]'>
+2026-12-15 21:13:41,783 [INFO] Filling 'Report name': Report Choice 41496
+2026-12-15 21:13:42,197 [INFO] Clicking: Add selection criteria
+2026-12-15 21:13:42,235 [INFO] Filling 'Employee name': test
+2026-12-15 21:13:43,763 [INFO] Clicking: Add display field
+2026-12-15 21:13:43,801 [INFO] Clicking: Save report
+2026-12-15 21:13:44,133 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewDefinedPredefinedReports
+2026-12-15 21:13:45,236 [INFO] Clicking: Select report: Report Choice 41496
+2026-12-15 21:13:45,248 [INFO] Clicking: <Locator frame=<Frame name= url='https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewDefinedPredefinedReports'> selector='internal:role=button[name="Delete Selected"i]'>
+2026-12-15 21:13:45,282 [INFO] Clicking: <Locator frame=<Frame name= url='https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewDefinedPredefinedReports'> selector='internal:role=button[name="No, Cancel"i]'>
+2026-12-15 21:13:45,318 [INFO] Clicking: <Locator frame=<Frame name= url='https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewDefinedPredefinedReports'> selector='internal:role=button[name="Delete Selected"i]'>
+2026-12-15 21:13:45,346 [INFO] Clicking: <Locator frame=<Frame name= url='https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewDefinedPredefinedReports'> selector='internal:role=button[name="Yes, Delete"i]'>

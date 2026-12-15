@@ -1,0 +1,4 @@
+2026-12-15 21:12:56,101 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-15 21:12:57,926 [INFO] Filling 'username field': Admin
+2026-12-15 21:12:58,139 [INFO] Filling 'password field': wrong-password
+2026-12-15 21:12:58,158 [INFO] Clicking: Login button
