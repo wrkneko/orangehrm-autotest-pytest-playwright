@@ -1,0 +1,4 @@
+INFO     src.api.api_client:api_client.py:68 Created employee Charles Smith -> empNumber=591
+INFO     src.api.api_client:api_client.py:84 Created user 'singhdiane' (id=184) for empNumber=591
+INFO     src.api.api_client:api_client.py:115 Deleted users [184]
+INFO     src.api.api_client:api_client.py:104 Deleted employees [591]

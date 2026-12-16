@@ -1,0 +1,4 @@
+2026-12-16 13:11:08,733 [INFO] Created employee Charles Smith -> empNumber=591
+2026-12-16 13:11:09,634 [INFO] Created user 'singhdiane' (id=184) for empNumber=591
+2026-12-16 13:11:09,930 [INFO] Deleted users [184]
+2026-12-16 13:11:10,647 [INFO] Deleted employees [591]

@@ -1,0 +1,3 @@
+2026-12-16 13:12:50,782 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-16 13:12:53,056 [INFO] Clicking: <Locator frame=<Frame name= url='https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'> selector='internal:text="Forgot your password?"s'>
+2026-12-16 13:12:55,531 [INFO] Clicking: Cancel button

@@ -1,0 +1,2 @@
+2026-12-16 13:11:08,066 [INFO] Created employee Michael Glenn -> empNumber=590
+2026-12-16 13:11:08,406 [INFO] Deleted employees [590]
