@@ -1,0 +1,2 @@
+2026-12-18 07:45:42,422 [INFO] Created employee Justin Adkins -> empNumber=1103
+2026-12-18 07:45:44,903 [INFO] Deleted employees [1103]

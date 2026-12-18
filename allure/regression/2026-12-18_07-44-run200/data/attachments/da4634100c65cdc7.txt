@@ -1,0 +1,2 @@
+2026-12-18 07:45:37,918 [INFO] Created employee Alexander Brandt -> empNumber=1101
+2026-12-18 07:45:39,323 [INFO] Deleted employees [1101]

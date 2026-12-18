@@ -1,0 +1,4 @@
+2026-12-18 07:45:46,403 [INFO] Created employee Eric Ayala -> empNumber=1104
+2026-12-18 07:45:49,934 [INFO] Created user 'santoslee' (id=387) for empNumber=1104
+2026-12-18 07:45:51,437 [INFO] Deleted users [387]
+2026-12-18 07:45:52,224 [INFO] Deleted employees [1104]
