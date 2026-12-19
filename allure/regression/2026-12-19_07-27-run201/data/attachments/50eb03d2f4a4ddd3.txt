@@ -1,0 +1,2 @@
+2026-12-19 07:28:23,959 [INFO] Created employee Gail Guzman -> empNumber=231
+2026-12-19 07:28:24,271 [INFO] Deleted employees [231]

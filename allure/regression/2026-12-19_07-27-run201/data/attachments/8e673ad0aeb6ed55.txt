@@ -1,0 +1,4 @@
+2026-12-19 07:28:25,557 [INFO] Created employee Pamela Arnold -> empNumber=233
+2026-12-19 07:28:26,139 [INFO] Created user 'karensims' (id=71) for empNumber=233
+2026-12-19 07:28:26,440 [INFO] Deleted users [71]
+2026-12-19 07:28:26,756 [INFO] Deleted employees [233]
