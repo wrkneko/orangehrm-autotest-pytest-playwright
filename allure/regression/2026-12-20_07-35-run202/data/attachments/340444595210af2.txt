@@ -1,0 +1,2 @@
+2026-12-20 07:36:45,078 [INFO] Created employee Elizabeth Garcia -> empNumber=321
+2026-12-20 07:36:45,379 [INFO] Deleted employees [321]
