@@ -1,0 +1,4 @@
+2026-12-21 08:24:39,082 [INFO] Created employee Kathleen Hoffman -> empNumber=258
+2026-12-21 08:24:39,665 [INFO] Created user 'xallen' (id=100) for empNumber=258
+2026-12-21 08:24:39,906 [INFO] Deleted users [100]
+2026-12-21 08:24:40,159 [INFO] Deleted employees [258]
