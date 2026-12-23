@@ -1,0 +1,2 @@
+2026-12-23 08:21:21,635 [INFO] Created employee Lori Harris -> empNumber=261
+2026-12-23 08:21:22,964 [INFO] Deleted employees [261]
