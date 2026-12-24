@@ -1,0 +1,2 @@
+2026-12-24 08:19:23,536 [INFO] Created employee Alexis Bernard -> empNumber=248
+2026-12-24 08:19:24,467 [INFO] Deleted employees [248]

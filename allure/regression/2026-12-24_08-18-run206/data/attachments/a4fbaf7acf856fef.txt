@@ -1,0 +1,2 @@
+2026-12-24 08:19:25,542 [INFO] Created employee Melissa Short -> empNumber=249
+2026-12-24 08:19:27,558 [INFO] Deleted employees [249]

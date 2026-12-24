@@ -1,0 +1,4 @@
+2026-12-24 08:19:30,767 [INFO] Created employee Sandra Dunn -> empNumber=250
+2026-12-24 08:19:33,967 [INFO] Created user 'cnoble' (id=84) for empNumber=250
+2026-12-24 08:19:35,655 [INFO] Deleted users [84]
+2026-12-24 08:19:38,143 [INFO] Deleted employees [250]
