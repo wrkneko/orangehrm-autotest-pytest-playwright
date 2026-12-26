@@ -1,0 +1,2 @@
+2026-12-26 08:10:26,947 [INFO] Created employee Adam Smith -> empNumber=186
+2026-12-26 08:10:27,359 [INFO] Deleted employees [186]

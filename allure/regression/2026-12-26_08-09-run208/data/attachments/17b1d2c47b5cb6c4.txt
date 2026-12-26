@@ -1,0 +1,9 @@
+2026-12-26 08:10:48,641 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-26 08:10:50,790 [INFO] Filling 'username field': Admin
+2026-12-26 08:10:52,122 [INFO] Filling 'password field': admin123
+2026-12-26 08:10:52,128 [INFO] Clicking: Login button
+2026-12-26 08:10:59,080 [INFO] Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/pim/addEmployee
+2026-12-26 08:11:00,147 [INFO] Filling 'first name': Alicia
+2026-12-26 08:11:01,044 [INFO] Filling 'last name': Gonzalez
+2026-12-26 08:11:01,054 [INFO] Filling 'employee id': 665432
+2026-12-26 08:11:01,059 [INFO] Clicking: Save button
