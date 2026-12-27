@@ -1,0 +1,4 @@
+2026-12-27 08:12:14,054 [INFO] Created employee Eric Gonzalez -> empNumber=180
+2026-12-27 08:12:14,614 [INFO] Created user 'johnny80' (id=71) for empNumber=180
+2026-12-27 08:12:14,902 [INFO] Deleted users [71]
+2026-12-27 08:12:15,195 [INFO] Deleted employees [180]

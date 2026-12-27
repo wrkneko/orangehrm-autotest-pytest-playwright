@@ -1,0 +1,2 @@
+2026-12-27 08:12:12,823 [INFO] Created employee Patrick Vargas -> empNumber=178
+2026-12-27 08:12:13,153 [INFO] Deleted employees [178]
