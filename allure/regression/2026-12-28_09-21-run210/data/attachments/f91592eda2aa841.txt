@@ -1,0 +1,4 @@
+2026-12-28 09:22:23,546 [INFO] Created employee Breanna Hughes -> empNumber=328
+2026-12-28 09:22:24,197 [INFO] Created user 'scott10' (id=221) for empNumber=328
+2026-12-28 09:22:24,482 [INFO] Deleted users [221]
+2026-12-28 09:22:24,780 [INFO] Deleted employees [328]
