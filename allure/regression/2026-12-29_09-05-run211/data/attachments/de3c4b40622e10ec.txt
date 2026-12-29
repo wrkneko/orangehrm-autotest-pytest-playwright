@@ -1,0 +1,4 @@
+2026-12-29 09:06:19,175 [INFO] Created employee Kara Johnston -> empNumber=477
+2026-12-29 09:06:20,040 [INFO] Created user 'hinesfelicia' (id=123) for empNumber=477
+2026-12-29 09:06:20,289 [INFO] Deleted users [123]
+2026-12-29 09:06:20,547 [INFO] Deleted employees [477]

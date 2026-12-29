@@ -1,0 +1,2 @@
+2026-12-29 09:06:18,624 [INFO] Created employee Vincent Aguirre -> empNumber=476
+2026-12-29 09:06:18,885 [INFO] Deleted employees [476]
