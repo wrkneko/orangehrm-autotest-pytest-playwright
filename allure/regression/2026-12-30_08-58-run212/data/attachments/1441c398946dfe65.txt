@@ -1,0 +1,4 @@
+2026-12-30 08:59:55,240 [INFO] Created employee Brady Ryan -> empNumber=460
+2026-12-30 09:00:00,765 [INFO] Created user 'lcochran' (id=159) for empNumber=460
+2026-12-30 09:00:03,931 [INFO] Deleted users [159]
+2026-12-30 09:00:06,845 [INFO] Deleted employees [460]
