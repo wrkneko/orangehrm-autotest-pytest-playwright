@@ -1,0 +1,2 @@
+2027-01-02 08:48:24,129 [INFO] Created employee Kelly Fletcher -> empNumber=462
+2027-01-02 08:48:25,132 [INFO] Deleted employees [462]
